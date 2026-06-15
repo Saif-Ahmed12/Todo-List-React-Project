@@ -1,0 +1,314 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&display=swap');
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 98.3vh;
+    background-color: #00030f;
+    background-image:
+    radial-gradient(ellipse at 20% 30%, rgba(59,130,246,0.25) 0%, transparent 60%),
+    radial-gradient(ellipse at 80% 70%, rgba(139,92,246,0.2) 0%, transparent 60%);
+    font-family: "Cairo", sans-serif;
+    direction: rtl;
+}
+
+.Content {
+    display: flex;
+    flex-direction: column;
+    width: 550px;
+    padding: 15px;
+    border-radius: 7px;
+    background-color: #f8faff;
+    max-height: 659px;
+    overflow-y: auto;
+    direction: ltr;
+}
+
+.Content > * {
+    direction: rtl;
+}
+
+.Content::-webkit-scrollbar {
+    width: 6px;
+}
+
+.Content::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.Content::-webkit-scrollbar-thumb {
+    background: linear-gradient(180deg, #3b82f6, #8b5cf6);
+    border-radius: 99px;
+}
+
+.Content::-webkit-scrollbar-thumb:hover {
+    background: linear-gradient(180deg, #60a5fa, #a78bfa);
+}
+
+/* Header */
+
+.Title {
+    text-align: center;
+    font-size: 35px;
+    margin-bottom: 22px;
+}
+
+.Title h1 {
+    margin: 0;
+}
+
+.Title hr {
+    margin-top: -30px;
+}
+
+.Buttons {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.Buttons .Page {
+    border-color: gainsboro;
+    color: gray;
+    font-size: 20px;
+    border-radius: 2px;
+}
+
+.Buttons .PageActive {
+    background-color: #FDECEF;
+    color: #C62828;
+}
+
+/* List */
+
+.List {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 15px;
+    margin-bottom: 30px;
+    border-radius: 7px;
+    color: white;
+    background-color: #252F88;
+    transition: 0.3s;
+}
+
+.List:hover {
+    padding: 30px 15px;
+    box-shadow: 0px 7px 7px rgb(0, 0, 0, 0.4);
+}
+
+.List h3 , .List p {
+    margin: 0;
+}
+
+.List h3 {
+    font-size: 23px;
+    font-weight: 600;
+}
+
+.List p {
+    font-weight: 100;
+    font-size: 20px;
+}
+
+.IconText .Edit , .IconText .Delete , .IconText .Done {
+    position: relative;
+    padding: 8px;
+    margin: 0 5px;
+    cursor: pointer;
+    font-size: 25px;
+    border-radius: 50%;
+    background-color: white;
+    transition: 0.3s;
+}
+
+.IconText .Edit:hover , .IconText .Delete:hover , .IconText .Done:hover {
+    filter: brightness(0.7);
+}
+
+.IconText .Edit {
+    border: 3px solid #1769AA;
+    color: #1769AA;
+}
+
+.IconText .Delete {
+    border: 3px solid #B23C17;
+    color: #B23C17;
+}
+
+.IconText .Done {
+    border: 3px solid #8BC34A;
+    background-color: #fff !important;
+    color: #8BC34A !important;
+}
+
+.IconText .activeDone {
+    color: #fff !important;
+    background-color: #8BC34A !important;
+}
+
+.AddSec {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.AddSec Button {
+    background-color: #3730a3;
+    padding: 0 75px;
+    margin-right: 6px;
+    font-size: 20px;
+    font-weight: 100;
+    transition: 0.3s;
+}
+
+.AddSec Button:hover {
+    background-color: #4338ca;
+}
+
+.AddSec .AddField {
+    flex: 1;
+}
+
+.AddSec .AddField label {
+    font-size: 18px;
+}
+
+/* DelModal */
+
+.DelModal {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    padding: 20px;
+    transform: translate(-50%, -50%);
+    width: 400px;
+    border-radius: 7px;
+    box-shadow: 24;
+    background-color: white;
+    z-index: 1000;
+}
+
+.DelModal .delText {
+    margin-bottom: 25px;
+}
+
+.DelModal h3 {
+    font-size: 21px;
+}
+
+.DelModal blockquote {
+    color: #777;
+}
+
+.DelModal h3 , .DelModal blockquote {
+    margin: 0 0 15px;
+}
+
+.DelModal .delbtn {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.DelModal .Delbtn {
+    font-weight: bold;
+    font-size: 17px;
+    padding: 0 15px;
+}
+
+.DelModal .Delbtn1 {
+    color: #757575;
+    padding-left: 0px;
+}
+
+.DelModal .Delbtn2 {
+    color: #E53935;
+}
+
+/* EditModal */
+
+.EditModal {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    padding: 20px;
+    transform: translate(-50%, -50%);
+    width: 600px;
+    border-radius: 7px;
+    box-shadow: 24;
+    background-color: white;
+    z-index: 1000;
+}
+
+.EditModal h3 {
+    margin: 0 0 15px;
+    font-size: 26px;
+    font-weight: 600;
+}
+
+.EditModal .EditModalField {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+
+.EditModal .EditModalField .editField {
+    margin-bottom: 20px;
+    font-size: 25px;
+    font-weight: bold;
+    direction: rtl;
+}
+
+.EditModal .EditModalField .editField input {
+    font-size: 20px;
+}
+
+.EditModal .EditModalField .editField label {
+    font-size: 20px;
+    right: 0 ;
+    font-weight: 100;
+    transform-origin: top right;
+}
+
+.EditModal .EditModalbtn {
+    direction: ltr;
+}
+
+.EditModal .EditModalbtn .editbtn {
+    padding: 0;
+    padding-left: 3px;
+    justify-content: start;
+    font-size: 20px;
+}
+
+.EditModal .EditModalbtn .editbtn1 {
+    color: #5c6bc0;
+}
+
+.EditModal .EditModalbtn .editbtn2 {
+    color: #d32f2f;
+}
+
+.css-4nmryk-MuiBackdrop-root-MuiModal-backdrop {
+    background-color: rgba(0, 0, 0, 0.11) !important;
+}
+
+/* Snackbar */
+
+.MuiPaper-root {
+    direction: rtl;
+    min-width: fit-content !important;
+    background-color: green !important;
+    border-radius: 6px !important;
+}
+
+.UpdateAlert {
+    color: #fff !important;
+    font-size: 16px !important;
+}
+
+.MuiAlert-icon {
+    color: #fff !important;
+    padding-left: 5px !important;
+}
+
